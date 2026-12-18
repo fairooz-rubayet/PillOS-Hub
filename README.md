@@ -71,7 +71,7 @@ Roadmap: [`documentation/roadmap.md`](documentation/roadmap.md)
 
 ### PillOS Portable (Multi-MCU hub build)
 
-> A tiny, portable cooperative OS core with a 10-function HAL, ported to 88 microcontrollers.
+> A tiny, portable cooperative OS core with a 10-function HAL, ported to 190 microcontrollers.
 
 - **Category:** Core OS / Portable
 - **Status:** Active (source in this hub: [pillos-portable/](pillos-portable/))
@@ -162,6 +162,7 @@ Computer Engineering student (VILNIUS TECH, Vilnius)
 `PillOS` - original capsule-inspired engineering identity. No copyrighted AKIRA artwork used.
 
 </div>
+
 
 
 
