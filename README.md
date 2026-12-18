@@ -57,16 +57,16 @@ Roadmap: [`documentation/roadmap.md`](documentation/roadmap.md)
 - **Tech:** C11, ARM Cortex-M, AVR, bare-metal, linker/startup, UART/I2C/GPIO
 - **Verified features:** preemptive round-robin scheduling, context switching, interactive shell, device drivers, static-memory design, host-side tests (base port: 52 checks documented in repo).
 - **Targets:** STM32F103, STM32F407, RP2040, SAMD21, nRF52840, ATmega328P
-- **Repo:** https://github.com/jayemabu-spec/PillOS
+- **Repo:** https://github.com/fairooz-rubayet/PillOS
 
 | Port | Target | Repo |
 |---|---|---|
-| PillOS | STM32F103 (Cortex-M3) | [PillOS](https://github.com/jayemabu-spec/PillOS) |
-| PillOS-F4 | STM32F407 (Cortex-M4F) | [PillOS-STM32F4-Discovery](https://github.com/jayemabu-spec/PillOS-STM32F4-Discovery) |
-| PillOS-Pico | RP2040 (Cortex-M0+) | [PillOS-Pico-RP2040](https://github.com/jayemabu-spec/PillOS-Pico-RP2040) |
-| PillOS-SAMD21 | SAMD21G18A (Cortex-M0+) | [PillOS-SAMD21-Zero](https://github.com/jayemabu-spec/PillOS-SAMD21-Zero) |
-| PillOS-nRF52 | nRF52840 (Cortex-M4F) | [PillOS-nRF52840](https://github.com/jayemabu-spec/PillOS-nRF52840) |
-| PillOS-AVR | ATmega328P (AVR 8-bit) | [PillOS-ATmega328P-Uno](https://github.com/jayemabu-spec/PillOS-ATmega328P-Uno) |
+| PillOS | STM32F103 (Cortex-M3) | [PillOS](https://github.com/fairooz-rubayet/PillOS) |
+| PillOS-F4 | STM32F407 (Cortex-M4F) | [PillOS-STM32F4-Discovery](https://github.com/fairooz-rubayet/PillOS-STM32F4-Discovery) |
+| PillOS-Pico | RP2040 (Cortex-M0+) | [PillOS-Pico-RP2040](https://github.com/fairooz-rubayet/PillOS-Pico-RP2040) |
+| PillOS-SAMD21 | SAMD21G18A (Cortex-M0+) | [PillOS-SAMD21-Zero](https://github.com/fairooz-rubayet/PillOS-SAMD21-Zero) |
+| PillOS-nRF52 | nRF52840 (Cortex-M4F) | [PillOS-nRF52840](https://github.com/fairooz-rubayet/PillOS-nRF52840) |
+| PillOS-AVR | ATmega328P (AVR 8-bit) | [PillOS-ATmega328P-Uno](https://github.com/fairooz-rubayet/PillOS-ATmega328P-Uno) |
 
 ---
 
@@ -76,7 +76,7 @@ Roadmap: [`documentation/roadmap.md`](documentation/roadmap.md)
 - **Status:** Prototype/design (public)
 - **Tech:** ATtiny85, DHT11, G5LE-14 relay, 12V DC heater control, KiCad
 - **What it is:** Custom PCB for a poultry incubator/heater control system (schematic to board layout).
-- **Repo:** https://github.com/jayemabu-spec/Poultry-heater
+- **Repo:** https://github.com/fairooz-rubayet/Poultry-heater
 
 ### Solar Battery Management System
 
@@ -84,7 +84,7 @@ Roadmap: [`documentation/roadmap.md`](documentation/roadmap.md)
 - **Status:** Prototype/design (private repo)
 - **Tech:** KiCad, solar input conditioning, battery monitoring/charging circuitry (as documented)
 - **What it is:** Solar battery management PCB design with board/schematic artifacts.
-- **Repo:** https://github.com/jayemabu-spec/Solar-battery-management (private)
+- **Repo:** https://github.com/fairooz-rubayet/Solar-battery-management (private)
 
 ### Prompt2PCB
 
@@ -92,7 +92,7 @@ Roadmap: [`documentation/roadmap.md`](documentation/roadmap.md)
 - **Status:** Working prototype (public)
 - **Tech:** Python, SKiDL, KiCad, FreeRouting, OpenCode
 - **What it is:** Prompt-to-PCB pipeline with ERC/DRC-gated output.
-- **Repo:** https://github.com/jayemabu-spec/Prompt2PCB
+- **Repo:** https://github.com/fairooz-rubayet/Prompt2PCB
 
 ### MiniKernel
 
@@ -100,7 +100,7 @@ Roadmap: [`documentation/roadmap.md`](documentation/roadmap.md)
 - **Status:** Complete/educational (public)
 - **Tech:** C, NASM, x86, QEMU
 - **What it is:** Educational Multiboot kernel with VGA, IDT, PIT, PS/2, shell.
-- **Repo:** https://github.com/jayemabu-spec/minikernel-educational-os
+- **Repo:** https://github.com/fairooz-rubayet/minikernel-educational-os
 
 ### NetScope
 
@@ -108,7 +108,7 @@ Roadmap: [`documentation/roadmap.md`](documentation/roadmap.md)
 - **Status:** Complete (public)
 - **Tech:** Python, C++17, PCAP
 - **What it is:** Offline network protocol analyzer for PCAP files.
-- **Repo:** https://github.com/jayemabu-spec/netscope-network-protocol-analyzer
+- **Repo:** https://github.com/fairooz-rubayet/netscope-network-protocol-analyzer
 
 ## 04 / Technology overview
 
@@ -133,7 +133,7 @@ See [`documentation/roadmap.md`](documentation/roadmap.md).
 
 ## 06 / Screenshots / demos
 
-- PillOS browser simulation demo: https://jayemabu-spec.github.io/#pillos (interactive browser simulation; not connected to hardware)
+- PillOS browser simulation demo: https://fairooz-rubayet.github.io/#pillos (interactive browser simulation; not connected to hardware)
 - Project screenshots/renders live in each project repo (PCB images, board renders, terminal captures). This hub keeps assets original and avoids duplicating private artifacts.
 
 ## 07 / Author
@@ -141,8 +141,8 @@ See [`documentation/roadmap.md`](documentation/roadmap.md).
 **A J M Fairooz Rubayet**  
 Computer Engineering student (VILNIUS TECH, Vilnius)
 
-- GitHub: https://github.com/jayemabu-spec
-- Portfolio: https://jayemabu-spec.github.io/
+- GitHub: https://github.com/fairooz-rubayet
+- Portfolio: https://fairooz-rubayet.github.io/
 
 ---
 
