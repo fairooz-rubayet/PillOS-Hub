@@ -41,8 +41,7 @@ Read more: [`documentation/design-philosophy.md`](documentation/design-philosoph
 |---|---|---|
 | **Core OS** | Bare-metal microcontroller OS ports (PillOS family) | STM32F103, RP2040, nRF52840, AVR |
 | **PillOS Portable** | Tiny cooperative portable OS with one core + thin HAL ports (43 MCUs / 44 envs) | STM32, ESP32/S2/S3/C3/C6/H2, RP2040/RP2350, AVR, SAMD, nRF, CH32V, RA4M1, MSP430 |
-| **Hardware / PCB** | Custom boards and control electronics | Poultry heater controller, Solar BMS, Prompt2PCB |
-| **Systems / Labs** | Tools, monitors, analyzers, simulators | NetScope, CircuitLab-Edu, MiniKernel |
+| **Systems / Labs** | Tools, monitors, analyzers, simulators | CircuitLab-Edu (and other non-PillOS projects on author profile) |
 | **Research / Education** | Signal processing and algorithm implementations | Viterbi, Reed-Solomon, IMU/fall/step experiments |
 
 Full inventory: [`documentation/project-index.md`](documentation/project-index.md)  
@@ -81,56 +80,14 @@ Roadmap: [`documentation/roadmap.md`](documentation/roadmap.md)
 - **What it is:** One shared kernel + thin per-MCU HAL ports (STM32, ESP32/ESP8266, RP2040/RP2350, AVR, SAMD, nRF52/nRF53, CH32V, Renesas RA4M1, TI MSP430/Tiva/CC3220, NXP LPC/i.MX RT, Maxim).
 - **Build:** cd pillos-portable && pio run -e bluepill_f103 (see [pillos-portable/README.md](pillos-portable/README.md))
 
----
-
-### Poultry Farm Heater Controller
-
-- **Category:** Hardware / PCB
-- **Status:** Prototype/design (public)
-- **Tech:** ATtiny85, DHT11, G5LE-14 relay, 12V DC heater control, KiCad
-- **What it is:** Custom PCB for a poultry incubator/heater control system (schematic to board layout).
-- **Repo:** https://github.com/fairooz-rubayet/Poultry-heater
-
-### Solar Battery Management System
-
-- **Category:** Hardware / PCB
-- **Status:** Prototype/design (private repo)
-- **Tech:** KiCad, solar input conditioning, battery monitoring/charging circuitry (as documented)
-- **What it is:** Solar battery management PCB design with board/schematic artifacts.
-- **Repo:** https://github.com/fairooz-rubayet/Solar-battery-management (private)
-
-### Prompt2PCB
-
-- **Category:** Hardware / Software tool
-- **Status:** Working prototype (public)
-- **Tech:** Python, SKiDL, KiCad, FreeRouting, OpenCode
-- **What it is:** Prompt-to-PCB pipeline with ERC/DRC-gated output.
-- **Repo:** https://github.com/fairooz-rubayet/Prompt2PCB
-
-### MiniKernel
-
-- **Category:** Systems / Education
-- **Status:** Complete/educational (public)
-- **Tech:** C, NASM, x86, QEMU
-- **What it is:** Educational Multiboot kernel with VGA, IDT, PIT, PS/2, shell.
-- **Repo:** https://github.com/fairooz-rubayet/minikernel-educational-os
-
-### NetScope
-
-- **Category:** Systems / Software
-- **Status:** Complete (public)
-- **Tech:** Python, C++17, PCAP
-- **What it is:** Offline network protocol analyzer for PCAP files.
-- **Repo:** https://github.com/fairooz-rubayet/netscope-network-protocol-analyzer
-
 ## 04 / Technology overview
 
 ```text
 Languages   : C, C++, Python, TypeScript, Assembly, NASM
 Embedded    : STM32, RP2040, SAMD21, nRF52840, ATmega328P, ESP32, ATtiny85
-Hardware    : KiCad, PCB layout, schematics, DHT11, relays, power/BMS circuits
+Hardware    : KiCad, PCB layout, schematics, MCU boards
 Systems     : bare-metal kernels, schedulers, UART/I2C/GPIO, QEMU, Linux /proc
-Tooling     : Git, GitHub Actions, Make/CMake, pytest, SKiDL, FreeRouting
+Tooling     : Git, GitHub Actions, Make/CMake, PlatformIO, pytest
 ```
 
 ## 05 / Roadmap
@@ -138,8 +95,7 @@ Tooling     : Git, GitHub Actions, Make/CMake, pytest, SKiDL, FreeRouting
 See [`documentation/roadmap.md`](documentation/roadmap.md).
 
 - [x] PillOS core family (6 MCU ports)
-- [x] Custom PCB projects (heater controller, solar BMS design)
-- [x] Systems tools and labs (NetScope, MiniKernel, CircuitLab-Edu, Prompt2PCB)
+- [x] Systems tools and labs (CircuitLab-Edu)
 - [ ] Per-port hardware validation notes / photos (where available)
 - [ ] Unified PillOS docs and porting guide
 - [ ] More board-level experiments
