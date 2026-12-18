@@ -1,4 +1,6 @@
-﻿<div align="center">
+﻿> **Canonical source of truth:** the unified PillOS monorepo is now at https://github.com/fairooz-rubayet/PillOS (all 6 preemptive MCU ports + PillOS Portable). This Hub remains as an ecosystem/reference repo.
+
+<div align="center">
 
 <img src="assets/banner/banner.svg" width="100%" alt="PillOS - experimental engineering ecosystem banner" />
 
@@ -162,6 +164,7 @@ Computer Engineering student (VILNIUS TECH, Vilnius)
 `PillOS` - original capsule-inspired engineering identity. No copyrighted AKIRA artwork used.
 
 </div>
+
 
 
 
