@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="assets/banner/banner.svg" width="100%" alt="PillOS - experimental engineering ecosystem banner" />
+<img src="assets/banner/pillos-banner.svg" width="100%" alt="PillOS - experimental engineering ecosystem banner" />
 
 <br/>
 
-<img src="assets/logo/logo-mark.svg" width="96" alt="PillOS capsule mark" />
+<img src="assets/logo/pillos-mark.svg" width="96" alt="PillOS capsule mark" />
 
 # PillOS
 
@@ -120,6 +120,7 @@ Computer Engineering student (VILNIUS TECH, Vilnius)
 `PillOS` - original capsule-inspired engineering identity. No copyrighted AKIRA artwork used.
 
 </div>
+
 
 
 
