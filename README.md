@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="assets/banner/banner.svg" width="100%" alt="PillOS - experimental engineering ecosystem banner" />
 
@@ -38,7 +38,6 @@ Read more: [`documentation/design-philosophy.md`](documentation/design-philosoph
 | Category | What lives here | Examples |
 |---|---|---|
 | **Core OS** | Bare-metal microcontroller OS ports (PillOS family) | STM32F103, RP2040, nRF52840, AVR |
-| **PillOS Portable** | Tiny cooperative portable OS with one core + thin HAL ports (43 MCUs / 44 envs) | STM32, ESP32/S2/S3/C3/C6/H2, RP2040/RP2350, AVR, SAMD, nRF, CH32V, RA4M1, MSP430 |
 | **Hardware / PCB** | Custom boards and control electronics | Poultry heater controller, Solar BMS, Prompt2PCB |
 | **Systems / Labs** | Tools, monitors, analyzers, simulators | NetScope, CircuitLab-Edu, MiniKernel |
 | **Research / Education** | Signal processing and algorithm implementations | Viterbi, Reed-Solomon, IMU/fall/step experiments |
@@ -68,16 +67,6 @@ Roadmap: [`documentation/roadmap.md`](documentation/roadmap.md)
 | PillOS-SAMD21 | SAMD21G18A (Cortex-M0+) | [PillOS-SAMD21-Zero](https://github.com/fairooz-rubayet/PillOS-SAMD21-Zero) |
 | PillOS-nRF52 | nRF52840 (Cortex-M4F) | [PillOS-nRF52840](https://github.com/fairooz-rubayet/PillOS-nRF52840) |
 | PillOS-AVR | ATmega328P (AVR 8-bit) | [PillOS-ATmega328P-Uno](https://github.com/fairooz-rubayet/PillOS-ATmega328P-Uno) |
-
-### PillOS Portable (Multi-MCU hub build)
-
-> A tiny, portable cooperative OS core with a 10-function HAL, ported to 43 microcontrollers.
-
-- **Category:** Core OS / Portable
-- **Status:** Active (source in this hub: [pillos-portable/](pillos-portable/))
-- **Tech:** C, cooperative scheduler, PlatformIO multi-env, bare-metal stubs
-- **What it is:** One shared kernel + thin per-MCU HAL ports (STM32, ESP32/ESP8266, RP2040/RP2350, AVR, SAMD, nRF52/nRF53, CH32V, Renesas RA4M1, MSP430).
-- **Build:** cd pillos-portable && pio run -e bluepill_f103 (see [pillos-portable/README.md](pillos-portable/README.md))
 
 ---
 
@@ -162,5 +151,3 @@ Computer Engineering student (VILNIUS TECH, Vilnius)
 `PillOS` - original capsule-inspired engineering identity. No copyrighted AKIRA artwork used.
 
 </div>
-
-
