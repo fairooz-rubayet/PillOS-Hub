@@ -768,6 +768,411 @@
   #define PILLOS_MCU_NAME   "i.MX RT1062 (Teensy 4.0)"
   #define PILLOS_ARCH       "cortex-m7"
   #define PILLOS_CLOCK_HZ   600000000UL
+
+#elif defined(PILLOS_BOARD_STM32L082)
+  #define PILLOS_MCU_NAME   "STM32L082CZT6"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   32000000UL
+#elif defined(PILLOS_BOARD_STM32L4Q5)
+  #define PILLOS_MCU_NAME   "STM32L4Q5ZGT6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   120000000UL
+#elif defined(PILLOS_BOARD_STM32U5A5)
+  #define PILLOS_MCU_NAME   "STM32U5A5ZJT6"
+  #define PILLOS_ARCH       "cortex-m33"
+  #define PILLOS_CLOCK_HZ   160000000UL
+#elif defined(PILLOS_BOARD_STM32C011)
+  #define PILLOS_MCU_NAME   "STM32C011F6P6"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_STM32C051)
+  #define PILLOS_MCU_NAME   "STM32C051C8T6"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_STM32C071)
+  #define PILLOS_MCU_NAME   "STM32C071RBT6"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_STM32C091)
+  #define PILLOS_MCU_NAME   "STM32C091RCT6"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_STM32C092)
+  #define PILLOS_MCU_NAME   "STM32C092RCT6"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_STM32F303RE)
+  #define PILLOS_MCU_NAME   "STM32F303RET6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   72000000UL
+#elif defined(PILLOS_BOARD_STM32F334C8)
+  #define PILLOS_MCU_NAME   "STM32F334C8T6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   72000000UL
+#elif defined(PILLOS_BOARD_STM32F401RE)
+  #define PILLOS_MCU_NAME   "STM32F401RET6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   84000000UL
+#elif defined(PILLOS_BOARD_STM32F407VG_D1)
+  #define PILLOS_MCU_NAME   "STM32F407VG (DISCO)"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   168000000UL
+#elif defined(PILLOS_BOARD_STM32F411RE)
+  #define PILLOS_MCU_NAME   "STM32F411RET6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   100000000UL
+#elif defined(PILLOS_BOARD_STM32F412RE)
+  #define PILLOS_MCU_NAME   "STM32F412RET6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   100000000UL
+#elif defined(PILLOS_BOARD_STM32F446ZE)
+  #define PILLOS_MCU_NAME   "STM32F446ZET6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   180000000UL
+#elif defined(PILLOS_BOARD_STM32F401RB)
+  #define PILLOS_MCU_NAME   "STM32F401RBT6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   84000000UL
+#elif defined(PILLOS_BOARD_STM32F103RB)
+  #define PILLOS_MCU_NAME   "STM32F103RBT6"
+  #define PILLOS_ARCH       "cortex-m3"
+  #define PILLOS_CLOCK_HZ   72000000UL
+#elif defined(PILLOS_BOARD_STM32F103RE)
+  #define PILLOS_MCU_NAME   "STM32F103RET6"
+  #define PILLOS_ARCH       "cortex-m3"
+  #define PILLOS_CLOCK_HZ   72000000UL
+#elif defined(PILLOS_BOARD_STM32F103RC)
+  #define PILLOS_MCU_NAME   "STM32F103RCT6"
+  #define PILLOS_ARCH       "cortex-m3"
+  #define PILLOS_CLOCK_HZ   72000000UL
+#elif defined(PILLOS_BOARD_STM32F103VE)
+  #define PILLOS_MCU_NAME   "STM32F103VET6"
+  #define PILLOS_ARCH       "cortex-m3"
+  #define PILLOS_CLOCK_HZ   72000000UL
+
+#elif defined(PILLOS_BOARD_ATMEGA162)
+  #define PILLOS_MCU_NAME   "ATmega162"
+  #define PILLOS_ARCH       "avr"
+  #define PILLOS_CLOCK_HZ   16000000UL
+#elif defined(PILLOS_BOARD_ATMEGA640)
+  #define PILLOS_MCU_NAME   "ATmega640"
+  #define PILLOS_ARCH       "avr"
+  #define PILLOS_CLOCK_HZ   16000000UL
+#elif defined(PILLOS_BOARD_ATMEGA1281)
+  #define PILLOS_MCU_NAME   "ATmega1281"
+  #define PILLOS_ARCH       "avr"
+  #define PILLOS_CLOCK_HZ   16000000UL
+#elif defined(PILLOS_BOARD_ATMEGA2561)
+  #define PILLOS_MCU_NAME   "ATmega2561"
+  #define PILLOS_ARCH       "avr"
+  #define PILLOS_CLOCK_HZ   16000000UL
+#elif defined(PILLOS_BOARD_ATTINY2313)
+  #define PILLOS_MCU_NAME   "ATtiny2313A"
+  #define PILLOS_ARCH       "avr"
+  #define PILLOS_CLOCK_HZ   8000000UL
+#elif defined(PILLOS_BOARD_ATTINY4313)
+  #define PILLOS_MCU_NAME   "ATtiny4313"
+  #define PILLOS_ARCH       "avr"
+  #define PILLOS_CLOCK_HZ   8000000UL
+#elif defined(PILLOS_BOARD_ATTINY261)
+  #define PILLOS_MCU_NAME   "ATtiny261A"
+  #define PILLOS_ARCH       "avr"
+  #define PILLOS_CLOCK_HZ   8000000UL
+#elif defined(PILLOS_BOARD_ATTINY461)
+  #define PILLOS_MCU_NAME   "ATtiny461A"
+  #define PILLOS_ARCH       "avr"
+  #define PILLOS_CLOCK_HZ   8000000UL
+#elif defined(PILLOS_BOARD_ATTINY861)
+  #define PILLOS_MCU_NAME   "ATtiny861A"
+  #define PILLOS_ARCH       "avr"
+  #define PILLOS_CLOCK_HZ   8000000UL
+#elif defined(PILLOS_BOARD_ATTINY1634)
+  #define PILLOS_MCU_NAME   "ATtiny1634"
+  #define PILLOS_ARCH       "avr"
+  #define PILLOS_CLOCK_HZ   8000000UL
+#elif defined(PILLOS_BOARD_ESP32S2MINI)
+  #define PILLOS_MCU_NAME   "ESP32-S2 Mini"
+  #define PILLOS_ARCH       "xtensa-lx7"
+  #define PILLOS_CLOCK_HZ   240000000UL
+#elif defined(PILLOS_BOARD_ESP32S3MINI)
+  #define PILLOS_MCU_NAME   "ESP32-S3 Mini"
+  #define PILLOS_ARCH       "xtensa-lx7"
+  #define PILLOS_CLOCK_HZ   240000000UL
+#elif defined(PILLOS_BOARD_ESP32C3SUPER)
+  #define PILLOS_MCU_NAME   "ESP32-C3 SuperMini"
+  #define PILLOS_ARCH       "riscv32"
+  #define PILLOS_CLOCK_HZ   160000000UL
+#elif defined(PILLOS_BOARD_ESP32DOIT)
+  #define PILLOS_MCU_NAME   "ESP32 DOIT DevKit V1"
+  #define PILLOS_ARCH       "xtensa-lx6"
+  #define PILLOS_CLOCK_HZ   240000000UL
+#elif defined(PILLOS_BOARD_ESP32WROVER)
+  #define PILLOS_MCU_NAME   "ESP32-WROVER-KIT"
+  #define PILLOS_ARCH       "xtensa-lx6"
+  #define PILLOS_CLOCK_HZ   240000000UL
+#elif defined(PILLOS_BOARD_NODEMCUV2)
+  #define PILLOS_MCU_NAME   "ESP8266 NodeMCU v2"
+  #define PILLOS_ARCH       "xtensa-l106"
+  #define PILLOS_CLOCK_HZ   80000000UL
+#elif defined(PILLOS_BOARD_D1_MINI)
+  #define PILLOS_MCU_NAME   "ESP8266 Wemos D1 mini"
+  #define PILLOS_ARCH       "xtensa-l106"
+  #define PILLOS_CLOCK_HZ   80000000UL
+#elif defined(PILLOS_BOARD_ESP12E)
+  #define PILLOS_MCU_NAME   "ESP8266 ESP-12E"
+  #define PILLOS_ARCH       "xtensa-l106"
+  #define PILLOS_CLOCK_HZ   80000000UL
+#elif defined(PILLOS_BOARD_SONOFF_BASIC)
+  #define PILLOS_MCU_NAME   "ESP8266 Sonoff Basic"
+  #define PILLOS_ARCH       "xtensa-l106"
+  #define PILLOS_CLOCK_HZ   80000000UL
+#elif defined(PILLOS_BOARD_HUZZAH_ESP8266)
+  #define PILLOS_MCU_NAME   "ESP8266 Adafruit HUZZAH"
+  #define PILLOS_ARCH       "xtensa-l106"
+  #define PILLOS_CLOCK_HZ   80000000UL
+
+#elif defined(PILLOS_BOARD_LPC812)
+  #define PILLOS_MCU_NAME   "NXP LPC812"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   30000000UL
+#elif defined(PILLOS_BOARD_LPC824)
+  #define PILLOS_MCU_NAME   "NXP LPC824"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   30000000UL
+#elif defined(PILLOS_BOARD_LPC1114)
+  #define PILLOS_MCU_NAME   "NXP LPC1114"
+  #define PILLOS_ARCH       "cortex-m0"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_LPC11U24)
+  #define PILLOS_MCU_NAME   "NXP LPC11U24"
+  #define PILLOS_ARCH       "cortex-m0"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_LPC1347)
+  #define PILLOS_MCU_NAME   "NXP LPC1347"
+  #define PILLOS_ARCH       "cortex-m3"
+  #define PILLOS_CLOCK_HZ   72000000UL
+#elif defined(PILLOS_BOARD_LPC4088DM)
+  #define PILLOS_MCU_NAME   "NXP LPC4088 Display Module"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   120000000UL
+#elif defined(PILLOS_BOARD_FRDM_KL05Z)
+  #define PILLOS_MCU_NAME   "NXP KL05Z"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_FRDM_KL27Z)
+  #define PILLOS_MCU_NAME   "NXP KL27Z"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_FRDM_KL43Z)
+  #define PILLOS_MCU_NAME   "NXP KL43Z"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_FRDM_K20D50M)
+  #define PILLOS_MCU_NAME   "NXP K20D50M"
+  #define PILLOS_ARCH       "cortex-m4"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_FRDM_K66F)
+  #define PILLOS_MCU_NAME   "NXP K66F"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   180000000UL
+#elif defined(PILLOS_BOARD_FRDM_K82F2)
+  #define PILLOS_MCU_NAME   "NXP K82F (v2 env)"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   150000000UL
+#elif defined(PILLOS_BOARD_TEENSY30)
+  #define PILLOS_MCU_NAME   "MK20DX128 (Teensy 3.0)"
+  #define PILLOS_ARCH       "cortex-m4"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_TEENSY31)
+  #define PILLOS_MCU_NAME   "MK20DX256 (Teensy 3.1/3.2)"
+  #define PILLOS_ARCH       "cortex-m4"
+  #define PILLOS_CLOCK_HZ   72000000UL
+#elif defined(PILLOS_BOARD_TEENSY35)
+  #define PILLOS_MCU_NAME   "MK64FX512 (Teensy 3.5)"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   120000000UL
+#elif defined(PILLOS_BOARD_TEENSYLC)
+  #define PILLOS_MCU_NAME   "MKL26Z64 (Teensy LC)"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_SAMD09)
+  #define PILLOS_MCU_NAME   "ATSAMD09D14A"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_SAMC21N)
+  #define PILLOS_MCU_NAME   "ATSAMC21N18A"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_SAME54)
+  #define PILLOS_MCU_NAME   "ATSAME54P20A"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   120000000UL
+#elif defined(PILLOS_BOARD_SAML10)
+  #define PILLOS_MCU_NAME   "ATSAML10E16A"
+  #define PILLOS_ARCH       "cortex-m23"
+  #define PILLOS_CLOCK_HZ   32000000UL
+
+#elif defined(PILLOS_BOARD_CH32V005)
+  #define PILLOS_MCU_NAME   "CH32V005E6R6"
+  #define PILLOS_ARCH       "riscv32"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_CH32V002)
+  #define PILLOS_MCU_NAME   "CH32V002F4P6"
+  #define PILLOS_ARCH       "riscv32"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_CH32V004)
+  #define PILLOS_MCU_NAME   "CH32V004F6P6"
+  #define PILLOS_ARCH       "riscv32"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_CH32V007)
+  #define PILLOS_MCU_NAME   "CH32V007E8R6"
+  #define PILLOS_ARCH       "riscv32"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_CH32X033)
+  #define PILLOS_MCU_NAME   "CH32X033F8P6"
+  #define PILLOS_ARCH       "riscv32"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_CH32L103)
+  #define PILLOS_MCU_NAME   "CH32L103C8T6"
+  #define PILLOS_ARCH       "riscv32"
+  #define PILLOS_CLOCK_HZ   96000000UL
+#elif defined(PILLOS_BOARD_CH59X)
+  #define PILLOS_MCU_NAME   "WCH CH592F"
+  #define PILLOS_ARCH       "riscv32"
+  #define PILLOS_CLOCK_HZ   60000000UL
+#elif defined(PILLOS_BOARD_GD32F330)
+  #define PILLOS_MCU_NAME   "GD32F330C8T6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   84000000UL
+#elif defined(PILLOS_BOARD_GD32F350)
+  #define PILLOS_MCU_NAME   "GD32F350CBT6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   108000000UL
+#elif defined(PILLOS_BOARD_GD32E230)
+  #define PILLOS_MCU_NAME   "GD32E230C8T6"
+  #define PILLOS_ARCH       "cortex-m23"
+  #define PILLOS_CLOCK_HZ   72000000UL
+#elif defined(PILLOS_BOARD_GD32E503)
+  #define PILLOS_MCU_NAME   "GD32E503RCT6"
+  #define PILLOS_ARCH       "cortex-m33"
+  #define PILLOS_CLOCK_HZ   180000000UL
+#elif defined(PILLOS_BOARD_GD32F403)
+  #define PILLOS_MCU_NAME   "GD32F403RGT6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   168000000UL
+#elif defined(PILLOS_BOARD_GD32F450)
+  #define PILLOS_MCU_NAME   "GD32F450VGT6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   200000000UL
+#elif defined(PILLOS_BOARD_GD32F470)
+  #define PILLOS_MCU_NAME   "GD32F470IGT6"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   240000000UL
+#elif defined(PILLOS_BOARD_HIFIVE1)
+  #define PILLOS_MCU_NAME   "SiFive FE310 (HiFive1)"
+  #define PILLOS_ARCH       "riscv32"
+  #define PILLOS_CLOCK_HZ   320000000UL
+#elif defined(PILLOS_BOARD_HIFIVE1_REVB)
+  #define PILLOS_MCU_NAME   "SiFive FE310 (HiFive1 Rev B)"
+  #define PILLOS_ARCH       "riscv32"
+  #define PILLOS_CLOCK_HZ   320000000UL
+#elif defined(PILLOS_BOARD_MAIX_ONE)
+  #define PILLOS_MCU_NAME   "Kendryte K210"
+  #define PILLOS_ARCH       "riscv64"
+  #define PILLOS_CLOCK_HZ   400000000UL
+#elif defined(PILLOS_BOARD_MAIX_BIT)
+  #define PILLOS_MCU_NAME   "Kendryte K210 (Maix Bit)"
+  #define PILLOS_ARCH       "riscv64"
+  #define PILLOS_CLOCK_HZ   400000000UL
+#elif defined(PILLOS_BOARD_MAIX_GO)
+  #define PILLOS_MCU_NAME   "Kendryte K210 (Maix Go)"
+  #define PILLOS_ARCH       "riscv64"
+  #define PILLOS_CLOCK_HZ   400000000UL
+#elif defined(PILLOS_BOARD_MAX32620)
+  #define PILLOS_MCU_NAME   "MAX32620FTHR"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   96000000UL
+
+#elif defined(PILLOS_BOARD_MSP430FR2355)
+  #define PILLOS_MCU_NAME   "MSP430FR2355"
+  #define PILLOS_ARCH       "msp430"
+  #define PILLOS_CLOCK_HZ   24000000UL
+#elif defined(PILLOS_BOARD_MSP430FR2433)
+  #define PILLOS_MCU_NAME   "MSP430FR2433"
+  #define PILLOS_ARCH       "msp430"
+  #define PILLOS_CLOCK_HZ   16000000UL
+#elif defined(PILLOS_BOARD_MSP430FR5994)
+  #define PILLOS_MCU_NAME   "MSP430FR5994"
+  #define PILLOS_ARCH       "msp430"
+  #define PILLOS_CLOCK_HZ   16000000UL
+#elif defined(PILLOS_BOARD_MSP430G2231)
+  #define PILLOS_MCU_NAME   "MSP430G2231"
+  #define PILLOS_ARCH       "msp430"
+  #define PILLOS_CLOCK_HZ   16000000UL
+#elif defined(PILLOS_BOARD_MSP430G2744)
+  #define PILLOS_MCU_NAME   "MSP430G2744"
+  #define PILLOS_ARCH       "msp430"
+  #define PILLOS_CLOCK_HZ   16000000UL
+#elif defined(PILLOS_BOARD_CC1310LP)
+  #define PILLOS_MCU_NAME   "CC1310 LaunchPad (Sub-1GHz)"
+  #define PILLOS_ARCH       "cortex-m3"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_EFM32GG990)
+  #define PILLOS_MCU_NAME   "EFM32GG990 (Giant Gecko)"
+  #define PILLOS_ARCH       "cortex-m3"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_EFM32HG322)
+  #define PILLOS_MCU_NAME   "EFM32HG322 (Happy Gecko)"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   25000000UL
+#elif defined(PILLOS_BOARD_EFM32WG990)
+  #define PILLOS_MCU_NAME   "EFM32WG990 (Wonder Gecko)"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_EFM32ZG222)
+  #define PILLOS_MCU_NAME   "EFM32ZG222 (Zero Gecko)"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   24000000UL
+#elif defined(PILLOS_BOARD_EFR32MG12)
+  #define PILLOS_MCU_NAME   "EFR32MG12 (Mighty Gecko)"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   40000000UL
+#elif defined(PILLOS_BOARD_SAMV71)
+  #define PILLOS_MCU_NAME   "ATSAMV71Q21"
+  #define PILLOS_ARCH       "cortex-m7"
+  #define PILLOS_CLOCK_HZ   300000000UL
+#elif defined(PILLOS_BOARD_SAMS70)
+  #define PILLOS_MCU_NAME   "ATSAMS70N21"
+  #define PILLOS_ARCH       "cortex-m7"
+  #define PILLOS_CLOCK_HZ   300000000UL
+#elif defined(PILLOS_BOARD_SAME70)
+  #define PILLOS_MCU_NAME   "ATSAME70Q21"
+  #define PILLOS_ARCH       "cortex-m7"
+  #define PILLOS_CLOCK_HZ   300000000UL
+#elif defined(PILLOS_BOARD_SODAQ_AUTONOMO)
+  #define PILLOS_MCU_NAME   "SAMD21 (SODAQ Autonomo)"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_THINGPLUS_SAMD51)
+  #define PILLOS_MCU_NAME   "SAMD51 (SparkFun Thing Plus)"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   120000000UL
+#elif defined(PILLOS_BOARD_ITSYBITSY_M4)
+  #define PILLOS_MCU_NAME   "SAMD51 (Adafruit ItsyBitsy M4)"
+  #define PILLOS_ARCH       "cortex-m4f"
+  #define PILLOS_CLOCK_HZ   120000000UL
+#elif defined(PILLOS_BOARD_METRO_M0)
+  #define PILLOS_MCU_NAME   "SAMD21 (Adafruit Metro M0)"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_SEEED_XIAO)
+  #define PILLOS_MCU_NAME   "SAMD21 (Seeeduino XIAO)"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
+#elif defined(PILLOS_BOARD_REDBOARD_TURBO)
+  #define PILLOS_MCU_NAME   "SAMD21 (SparkFun RedBoard Turbo)"
+  #define PILLOS_ARCH       "cortex-m0+"
+  #define PILLOS_CLOCK_HZ   48000000UL
 #else
   #define PILLOS_MCU_NAME   "unknown"
   #define PILLOS_ARCH       "unknown"
@@ -775,6 +1180,11 @@
 #endif
 
 #endif /* PILLOS_BOARDS_H */
+
+
+
+
+
 
 
 

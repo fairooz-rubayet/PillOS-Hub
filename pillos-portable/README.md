@@ -3,7 +3,7 @@
 A tiny, portable cooperative "mini-OS" for microcontroller boards (including STM32 "pill" boards).  
 Goal: one small core + a thin HAL per MCU, so the same app runs on many microcontrollers.
 
-**Status:** v0.1.0 — cooperative scheduler, portable HAL, **190 MCU ports** (191 PlatformIO board envs) + bare-metal stubs.
+**Status:** v0.1.0 — cooperative scheduler, portable HAL, **290 MCU ports** (291 PlatformIO board envs) + bare-metal stubs.
 
 ## Supported microcontrollers / boards
 
@@ -117,13 +117,13 @@ PillOS/
 │   └── main.c            # blink example (default build)
 ├── ports/
 │   ├── stm32f103/hal_stm32f103.c
-│   ├── ...               # one folder per MCU (190 ports)
+│   ├── ...               # one folder per MCU (290 ports)
 │   └── template/hal_template.c
 ├── boards/
 │   └── boards.h          # board/MCU identity macros
 ├── examples/
 │   └── blink/main.c
-├── platformio.ini        # multi-board build envs (191 envs)
+├── platformio.ini        # multi-board build envs (291 envs)
 ├── Makefile              # bare-metal reference build
 └── LICENSE
 ```
@@ -199,5 +199,6 @@ The HAL is intentionally tiny (10 functions) so a new port is usually < 60 lines
 ## License
 
 MIT (see `LICENSE`).
+
 
 
