@@ -3,7 +3,7 @@
 A tiny, portable cooperative "mini-OS" for microcontroller boards (including STM32 "pill" boards).  
 Goal: one small core + a thin HAL per MCU, so the same app runs on many microcontrollers.
 
-**Status:** v0.1.0 — cooperative scheduler, portable HAL, **43 MCU ports** (44 PlatformIO board envs) + bare-metal stubs.
+**Status:** v0.1.0 — cooperative scheduler, portable HAL, **88 MCU ports** (89 PlatformIO board envs) + bare-metal stubs.
 
 ## Supported microcontrollers / boards
 
@@ -52,7 +52,55 @@ Goal: one small core + a thin HAL per MCU, so the same app runs on many microcon
 | `ch32v003` | CH32V003F4P6 | RISC-V (QingKe) | 48 MHz | Ultra-low-cost WCH MCU |
 | `ch32v307` | CH32V307VCT6 | RISC-V (QingKe) | 144 MHz | WCH CH32V307 eval board |
 | `uno_r4_minima` | Renesas RA4M1 | Cortex-M4 | 48 MHz | Arduino UNO R4 Minima |
-| `msp430g2553` | MSP430G2553 | MSP430 | 16 MHz | TI LaunchPad MSP-EXP430G2 |
+| msp430g2553 | MSP430G2553 | MSP430 | 16 MHz | TI LaunchPad MSP-EXP430G2 |
+| stm32f042 | STM32F042K6T6 | Cortex-M0 | 48 MHz | Nucleo-F042K6 |
+| stm32f091 | STM32F091RCT6 | Cortex-M0 | 48 MHz | Nucleo-F091RC |
+| stm32f103c6 | STM32F103C6T6 | Cortex-M3 | 72 MHz | Blue Pill (small) |
+| stm32f207 | STM32F207ZG | Cortex-M3 | 120 MHz | Nucleo-F207ZG |
+| stm32f302 | STM32F302R8T6 | Cortex-M4F | 72 MHz | Nucleo-F302R8 |
+| stm32f334 | STM32F334R8T6 | Cortex-M4F | 72 MHz | Nucleo-F334R8 |
+| stm32f405 | STM32F405RGT6 | Cortex-M4F | 168 MHz | Generic F405RG / Feather |
+| stm32f412 | STM32F412ZGT6 | Cortex-M4F | 100 MHz | Nucleo-F412ZG |
+| stm32f429 | STM32F429ZIT6 | Cortex-M4F | 180 MHz | Nucleo-F429ZI |
+| stm32f746 | STM32F746ZGT6 | Cortex-M7 | 216 MHz | Nucleo-F746ZG |
+| stm32g030 | STM32G030F6P6 | Cortex-M0+ | 64 MHz | Generic G030 |
+| stm32g0b1 | STM32G0B1RET6 | Cortex-M0+ | 64 MHz | Nucleo-G0B1RE |
+| stm32g474 | STM32G474RET6 | Cortex-M4F | 170 MHz | Nucleo-G474RE |
+| stm32h503 | STM32H503RBT6 | Cortex-M33 | 250 MHz | Nucleo-H503RB |
+| stm32h563 | STM32H563ZIT6 | Cortex-M33 | 250 MHz | Nucleo-H563ZI |
+| stm32l011 | STM32L011K4T6 | Cortex-M0+ | 32 MHz | Nucleo-L011K4 |
+| stm32l031 | STM32L031K6T6 | Cortex-M0+ | 32 MHz | Nucleo-L031K6 |
+| stm32l152 | STM32L152RET6 | Cortex-M3 | 32 MHz | Nucleo-L152RE |
+| stm32l412 | STM32L412KBU6 | Cortex-M4F | 80 MHz | Nucleo-L412KB |
+| stm32l452 | STM32L452RET6 | Cortex-M4F | 80 MHz | Nucleo-L452RE |
+| stm32l4r5 | STM32L4R5ZIT6 | Cortex-M4F | 120 MHz | Nucleo-L4R5ZI |
+| stm32wl55 | STM32WL55JCI6 | Cortex-M4 | 48 MHz | Nucleo-WL55JC (LoRa) |
+| stm32c031 | STM32C031C6T6 | Cortex-M0+ | 48 MHz | Nucleo-C031C6 |
+| stm32f769 | STM32F769NIH6 | Cortex-M7 | 216 MHz | Discovery F769NI |
+| esp32p4 | ESP32-P4 | RISC-V | 400 MHz | ESP32-P4 EV Board |
+| tmega168 | ATmega168P | AVR | 16 MHz | Arduino Nano (168) |
+| tmega1284 | ATmega1284P | AVR | 16 MHz | Mighty 1284P |
+| tmega644 | ATmega644P | AVR | 16 MHz | Sanguino/644P |
+| tmega8 | ATmega8A | AVR | 16 MHz | Classic ATmega8 |
+| ttiny13 | ATtiny13A | AVR | 9.6 MHz | Tiny AVR |
+| ttiny84 | ATtiny84A | AVR | 8 MHz | Tiny AVR |
+| 
+rf52810 | nRF52810 | Cortex-M4 | 64 MHz | nRF52 DK (52810) |
+| 
+rf52833 | nRF52833 | Cortex-M4F | 64 MHz | nRF52833 DK / micro:bit v2 |
+| 
+rf9160 | nRF9160 | Cortex-M33 | 64 MHz | nRF9160 DK (LTE-M/NB-IoT) |
+| samd11 | ATSAMD11D14A | Cortex-M0+ | 48 MHz | Tiny SAMD11 |
+| same51 | ATSAME51J19A | Cortex-M4F | 120 MHz | Feather M4 CAN / SAME51 |
+| saml21 | ATSAML21J18B | Cortex-M0+ | 48 MHz | SAML21 Xplained Pro |
+| lpc1768 | NXP LPC1768 | Cortex-M3 | 96 MHz | mbed LPC1768 |
+| lpc55s69 | NXP LPC55S69 | Cortex-M33 | 150 MHz | LPCXpresso55S69 |
+| max32630 | MAX32630FTHR | Cortex-M4F | 96 MHz | Maxim MAX32630FTHR |
+| 	m4c123 | TM4C123GH6PM | Cortex-M4F | 80 MHz | TI Tiva C LaunchPad |
+| msp430f5529 | MSP430F5529 | MSP430 | 25 MHz | MSP-EXP430F5529LP |
+| cc3220sf | CC3220SF | Cortex-M4 | 80 MHz | SimpleLink Wi-Fi LaunchPad |
+| gd32vf103 | GD32VF103CBT6 | RISC-V | 108 MHz | Sipeed Longan Nano |
+| ch32v203 | CH32V203C8T6 | RISC-V | 144 MHz | WCH CH32V203 |
 
 \* Pico W LED is behind the CYW43; use the Pico SDK WiFi LED call or map to an external GPIO.
 
@@ -69,13 +117,13 @@ PillOS/
 │   └── main.c            # blink example (default build)
 ├── ports/
 │   ├── stm32f103/hal_stm32f103.c
-│   ├── ...               # one folder per MCU (43 ports)
+│   ├── ...               # one folder per MCU (88 ports)
 │   └── template/hal_template.c
 ├── boards/
 │   └── boards.h          # board/MCU identity macros
 ├── examples/
 │   └── blink/main.c
-├── platformio.ini        # multi-board build envs (44 envs)
+├── platformio.ini        # multi-board build envs (89 envs)
 ├── Makefile              # bare-metal reference build
 └── LICENSE
 ```
@@ -151,3 +199,4 @@ The HAL is intentionally tiny (10 functions) so a new port is usually < 60 lines
 ## License
 
 MIT (see `LICENSE`).
+
