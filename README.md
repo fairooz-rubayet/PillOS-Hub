@@ -1,4 +1,4 @@
-﻿> **Canonical source of truth:** the unified PillOS monorepo is now at https://github.com/fairooz-rubayet/PillOS (all 6 preemptive MCU ports + PillOS Portable). This Hub remains as an ecosystem/reference repo.
+﻿> **Canonical source of truth:** the unified PillOS monorepo is now at [fairooz-rubayet/PillOS](https://github.com/fairooz-rubayet/PillOS) (all 6 preemptive MCU ports + PillOS Portable). [Explore PillOS →](https://fairooz-rubayet.github.io/PillOS/) &nbsp;|&nbsp; This Hub remains as an ecosystem/reference repo.
 
 <div align="center">
 
@@ -40,7 +40,7 @@ Read more: [`documentation/design-philosophy.md`](documentation/design-philosoph
 | Category | What lives here | Examples |
 |---|---|---|
 | **Core OS** | Bare-metal microcontroller OS ports (PillOS family) | STM32F103, RP2040, nRF52840, AVR |
-| **PillOS Portable** | Tiny cooperative portable OS with one core + thin HAL ports (43 MCUs / 44 envs) | STM32, ESP32/S2/S3/C3/C6/H2, RP2040/RP2350, AVR, SAMD, nRF, CH32V, RA4M1, MSP430 |
+| **PillOS Portable** | Tiny cooperative portable OS with one core + thin HAL ports (290 MCU ports / 291 PlatformIO envs, source-verified) | STM32, ESP32/S2/S3/C3/C6/H2, RP2040/RP2350, AVR, SAMD, nRF, CH32V, RA4M1, MSP430 |
 | **Systems / Labs** | Tools, monitors, analyzers, simulators | CircuitLab-Edu (and other non-PillOS projects on author profile) |
 | **Research / Education** | Signal processing and algorithm implementations | Viterbi, Reed-Solomon, IMU/fall/step experiments |
 
@@ -75,7 +75,7 @@ Roadmap: [`documentation/roadmap.md`](documentation/roadmap.md)
 > A tiny, portable cooperative OS core with a 10-function HAL, ported to 290 microcontrollers.
 
 - **Category:** Core OS / Portable
-- **Status:** Active (source in this hub: [pillos-portable/](pillos-portable/))
+- **Status:** Active (canonical source now in [PillOS monorepo](https://github.com/fairooz-rubayet/PillOS/tree/main/pillos-portable); hub copy kept as reference: [pillos-portable/](pillos-portable/))
 - **Tech:** C, cooperative scheduler, PlatformIO multi-env, bare-metal stubs
 - **What it is:** One shared kernel + thin per-MCU HAL ports (STM32, ESP32/ESP8266, RP2040/RP2350, AVR, SAMD, nRF52/nRF53, CH32V, Renesas RA4M1, TI MSP430/Tiva/CC3220, NXP LPC/i.MX RT, Maxim).
 - **Build:** cd pillos-portable && pio run -e bluepill_f103 (see [pillos-portable/README.md](pillos-portable/README.md))
